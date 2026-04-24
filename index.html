@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Romantic Letter</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    background: #6FCF97;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  /* FRAME UTAMA (PENGGABUNG) */
+  .container {
+    width: 353px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* LETTER */
+  .letter-frame {
+    width: 100%;
+    height: 529px;
+    background: #EFE3CA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px 6px 0 0; /* atas rounded, bawah flat */
+  }
+
+  .letter-text {
+  padding: 60px 10px;
+  text-align: left;
+  font-size: 12px;
+  line-height: 20px;
+  color: #333;
+  text-shadow: 0px 4px 4px rgba(0,0,0,0.25);
+  width: 100%;
+}
+
+  /* FOTO */
+  .photo-frame {
+    width: 100%;
+    height: 529px;
+    background: #ffffff;
+    overflow: hidden;
+    border-radius: 0 0 6px 6px; /* bawah rounded, atas flat */
+  }
+
+  .photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+body {
+  background: #6FCF97;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 500px;
+  }
+
+  .letter-frame,
+  .photo-frame {
+    height: 600px;
+  }
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+</style>
+</head>
+
+<body>
+
+  <!-- FRAME PENGGABUNG -->
+  <div class="container">
+
+    <!-- LETTER -->
+    <div class="letter-frame">
+      <div class="letter-text">
+        Karen,<br><br>
+        Happy Birthday!<br><br>
+        Today is such a special day because the one who makes 
+my life so much happier was born.<br><br>
+        On your birthday, I wish you endless happiness, 
+good health, and success in everything you do. 
+I hope every dream you have slowly becomes reality, 
+step by step. And I hope I can always be there with you 
+through every part of your journey.<br><br>
+        Thank you for being in my life, for your love, your care, 
+and for always being someone I can rely on. 
+You make my world feel lighter and more meaningful 
+just by being you.<br><br>
+        I hope today brings you 
+as much happiness as you bring into my life.<br><br>
+        May 3rd, 2026
+      </div>
+    </div>
+
+    <!-- FOTO -->
+    <div class="photo-frame">
+      <img src="sayanggkaren.jpeg" alt="foto">
+    </div>
+
+  </div>
+
+</body>
+</html>
